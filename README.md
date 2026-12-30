@@ -55,7 +55,7 @@
 
 ## 安装与使用
 
-1. 前往 [Releases](https://github.com/TimeseekerKK/Pure-Hongguo/releases) 下载最新 `PureHongguo-v1.1.0-release.apk` 并安装。
+1. 前往 [Releases](https://github.com/TimeseekerKK/Pure-Hongguo/releases) 下载最新 `PureHongguo-v1.1.1-release.apk` 并安装。
 2. 打开 **LSPosed 管理器**（需支持 LibXposed API 101 / 102）→ 进入「模块」→ 启用 **Pure Hongguo** → 作用域仅勾选 **红果免费漫剧（`com.kylin.read`）**。
 3. 强行停止并重新启动红果免费漫剧。
 4. 切换到「我的」页面，**长按右上角 `≡` 图标** 即可打开模块设置面板，按需勾选任务与日志开关。
